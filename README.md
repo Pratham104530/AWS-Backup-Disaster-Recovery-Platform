@@ -242,3 +242,26 @@ This is a hands-on learning project, not a production-ready disaster recovery pl
 ## Disclaimer
 
 This project was created for educational and practical cloud engineering experience. Resource names, configurations, and architecture are documented for learning purposes. Do not use this configuration as a production disaster recovery design without additional security, resilience, testing, and cost reviews.
+
+## 📸 Project Screenshots
+
+### AWS Infrastructure
+![EC2 Instance](screenshots/AWS%20EC2.png)
+![AWS Backup Recovery Points](screenshots/AWS%20recovery%20points.png)
+
+### Monitoring
+![CloudWatch Dashboard](screenshots/AWS%20CloudWatch.png)
+![CloudWatch Alarms](screenshots/AWS%20Alarm.png)
+
+### Automation
+![EventBridge Event Pattern](screenshots/AWS%20Eventbridge%20event%20pattern.png)
+![EventBridge Targets](screenshots/AWS%20Eventbridge%20targets.png)
+![Lambda Function](screenshots/AWS%20Lambda.png)
+
+### Storage and Auditing
+![S3 Reports](screenshots/AWS%20S3.png)
+![CloudTrail Audit](screenshots/AWS%20Cloudtrail%20audit.png)
+![CloudTrail Audit Details](screenshots/AWS%20Cloudtrail%20audit%201.png)
+
+### Disaster Recovery
+![Disaster Recovery Test](screenshots/AWS%20Disaster%20Recovery.png)
