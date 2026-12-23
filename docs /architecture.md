@@ -140,32 +140,7 @@ CloudTrail helps investigate AWS API operations such as EBS volume creation and 
 - The project demonstrates backup and recovery workflows but is not a production-ready high-availability design.
 
 
-## 8. Complete Architecture Diagram
 
-```mermaid
-flowchart TD
-    A["ShopSphere Application"] --> B["Ubuntu EC2 Instance"]
-    B --> C["EBS Data Volume"]
-    C --> D["AWS Backup Plan"]
-    D --> E["Backup Vault"]
-    E --> F["Recovery Point"]
-    F --> G["Restore as New EBS Volume"]
-    G --> H["Read-only Mount and Data Verification"]
-
-    D --> I["EventBridge"]
-    I --> J["SNS Notifications"]
-    I --> K["Lambda Automation"]
-    K --> L["Amazon S3 Reports"]
-
-    B --> M["Amazon CloudWatch"]
-    M --> N["Dashboard and Alarms"]
-    N --> J
-
-    O["AWS CloudTrail"] --> P["S3 Audit Logs"]
-
-    style E fill:#d9ead3,stroke:#38761d
-    style K fill:#cfe2f3,stroke:#1155cc
-    style H fill:#d9ead3,stroke:#38761d
 
 
 ## 7. Main Recovery Objective
